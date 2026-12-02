@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "X Video Link",
+  "description": "Copy a direct CDN link for videos posted on X.",
+  "version": "1.2.0",
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["page-bridge.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
