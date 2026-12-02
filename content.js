@@ -32,7 +32,20 @@
       || null;
   }
 
-  async function copyVideoLink(id, article) {
+  function closeShareMenu(item, article) {
+    const menu = item.closest('[role="menu"]');
+    const shareButton = article.querySelector('[data-testid="share"], [aria-label*="Share"], [aria-label*="Compartir"]');
+    if (!menu || !shareButton) return;
+
+    menu.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', code: 'Escape', bubbles: true }));
+    window.setTimeout(() => {
+      const menuIsVisible = item.isConnected && menu.isConnected && menu.getClientRects().length > 0;
+      const isAlreadyClosed = shareButton.getAttribute('aria-expanded') === 'false';
+      if (menuIsVisible && !isAlreadyClosed) shareButton.click();
+    }, 50);
+  }
+
+  async function copyVideoLink(id, article, item) {
     const url = linksByTweet.get(id) || videoUrlFromPost(article);
     if (!url) {
       showToast('No se encontró el enlace. Reproduce el video e inténtalo de nuevo.', 'error');
@@ -42,9 +55,11 @@
     try {
       await navigator.clipboard.writeText(url);
       showToast('¡Enlace copiado!', 'success');
+      closeShareMenu(item, article);
     } catch {
       window.prompt('Copia el enlace directo del video:', url);
       showToast('El enlace está listo para copiar.', 'info');
+      closeShareMenu(item, article);
     }
   }
 
@@ -75,7 +90,7 @@
     item.type = 'button';
     item.className = menuItemClass;
     item.setAttribute('role', 'menuitem');
-    item.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M3.9 12a5.1 5.1 0 0 1 5.1-5.1h3v2h-3a3.1 3.1 0 1 0 0 6.2h3v2h-3A5.1 5.1 0 0 1 3.9 12Zm5.1 1h6v-2H9v2Zm6-6.1h-3v2h3a3.1 3.1 0 1 1 0 6.2h-3v2h3a5.1 5.1 0 1 0 0-10.2Z"/></svg><span data-label>Obtener enlace del video</span>';
+    item.innerHTML = '<svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none"><rect x="3" y="5.5" width="13.5" height="13" rx="2.5" stroke="currentColor" stroke-width="2"/><path d="m9 9 5 3-5 3V9Z" fill="currentColor"/><path d="m18 9 3-2v10l-3-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-label>Obtener enlace del video</span>';
     Object.assign(item.style, {
       alignItems: 'center',
       background: 'transparent',
@@ -100,7 +115,7 @@
     item.addEventListener('mouseleave', () => { item.style.background = 'transparent'; });
     item.addEventListener('click', (event) => {
       event.preventDefault();
-      copyVideoLink(id, article);
+      copyVideoLink(id, article, item);
     });
     return item;
   }
