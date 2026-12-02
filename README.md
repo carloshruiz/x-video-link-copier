@@ -6,7 +6,7 @@
 
 A lightweight Chrome extension that copies a direct video link from X's **Share** menu.
 
-![Version 1.2.0](https://img.shields.io/badge/version-1.2.0-1d9bf0?style=flat-square)
+![Version 1.2.1](https://img.shields.io/badge/version-1.2.1-1d9bf0?style=flat-square)
 ![Chrome Manifest V3](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 ![No external services](https://img.shields.io/badge/privacy-no%20external%20services-20a779?style=flat-square)
 
@@ -56,6 +56,7 @@ The extension does not include analytics, accounts, server permissions, or exter
 ├── manifest.json   # Manifest V3 configuration
 ├── page-bridge.js  # Reads video responses loaded by X
 ├── content.js      # Adds the menu option and confirmation
+├── icons/          # SVG source and Chrome PNG icon sizes
 └── docs/
     └── preview.svg # Illustrative preview for this README
 ```
