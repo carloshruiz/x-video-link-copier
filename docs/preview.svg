@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" fill="none">
+  <title>Illustrative preview of X Video Link</title>
+  <desc>X share menu with the Get video link option and a link copied confirmation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="82" y1="38" x2="1103" y2="629" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101820"/>
+      <stop offset="1" stop-color="#07111D"/>
+    </linearGradient>
+    <linearGradient id="video" x1="210" y1="180" x2="690" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#274F65"/>
+      <stop offset=".52" stop-color="#182932"/>
+      <stop offset="1" stop-color="#121820"/>
+    </linearGradient>
+    <linearGradient id="road" x1="240" y1="355" x2="650" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#363C40"/>
+      <stop offset="1" stop-color="#161B20"/>
+    </linearGradient>
+    <filter id="shadow" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB" filterUnits="objectBoundingBox">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="menuShadow" x="620" y="140" width="482" height="394" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="10"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="650" rx="28" fill="url(#bg)"/>
+  <circle cx="1050" cy="80" r="210" fill="#1D9BF0" fill-opacity=".09" filter="url(#shadow)"/>
+  <circle cx="80" cy="610" r="200" fill="#7856FF" fill-opacity=".08" filter="url(#shadow)"/>
+
+  <rect x="70" y="54" width="1060" height="542" rx="24" fill="#000" fill-opacity=".22" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <path d="M70 112h1060" stroke="#FFFFFF" stroke-opacity=".08"/>
+  <path d="M106 82h18m-9-9v18" stroke="#F7F9F9" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="146" y="89" fill="#F7F9F9" font-family="Arial, sans-serif" font-size="19" font-weight="700">Inicio</text>
+  <text x="1066" y="89" fill="#77838D" font-family="Arial, sans-serif" font-size="13" text-anchor="end">ILLUSTRATIVE PREVIEW</text>
+
+  <circle cx="124" cy="151" r="20" fill="#273746"/>
+  <circle cx="124" cy="145" r="6" fill="#A9BAC6"/>
+  <path d="M112 163c2.3-7 6.4-10 12-10s9.7 3 12 10" fill="#A9BAC6"/>
+  <text x="158" y="147" fill="#F7F9F9" font-family="Arial, sans-serif" font-size="16" font-weight="700">Example account</text>
+  <text x="297" y="147" fill="#77838D" font-family="Arial, sans-serif" font-size="15">@example · 2h</text>
+  <text x="158" y="172" fill="#D7DCE0" font-family="Arial, sans-serif" font-size="15">Share the video without sharing the whole post.</text>
+
+  <rect x="158" y="195" width="522" height="268" rx="18" fill="url(#video)" stroke="#303B44"/>
+  <circle cx="260" cy="242" r="47" fill="#A3E8EF" fill-opacity=".10"/>
+  <path d="M158 354h522v91a18 18 0 0 1-18 18H176a18 18 0 0 1-18-18v-91Z" fill="url(#road)"/>
+  <path d="M158 382c102-29 172-40 259-24 89 16 172 35 263 22v83H158v-81Z" fill="#222A2F"/>
+  <path d="M158 404c117-18 193-21 282-5s158 20 240 6v58H158v-59Z" fill="#3C4448"/>
+  <path d="m203 422 112-7m49-2 105 7m49 1 108-8" stroke="#D7CBA0" stroke-opacity=".52" stroke-width="3" stroke-linecap="round" stroke-dasharray="19 17"/>
+  <path d="M222 311h388" stroke="#879BA4" stroke-opacity=".28" stroke-width="4"/>
+  <path d="M258 268v110m92-110v100m96-100v107m96-107v116" stroke="#667C85" stroke-opacity=".48" stroke-width="5"/>
+  <path d="M242 298h371" stroke="#A9C5C9" stroke-opacity=".18" stroke-width="7"/>
+  <g>
+    <path d="M360 356c14-20 31-31 55-32l52 3c14 2 26 12 33 28l12 28H340l20-27Z" fill="#D4D8D5"/>
+    <path d="m405 333 55 2 22 20H388l17-22Z" fill="#1C272D"/>
+    <path d="M371 360h123" stroke="#F7F9F9" stroke-opacity=".34" stroke-width="3"/>
+    <path d="M351 372h163" stroke="#EC3343" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="380" cy="386" r="13" fill="#101820" stroke="#82919A" stroke-width="4"/>
+    <circle cx="487" cy="386" r="13" fill="#101820" stroke="#82919A" stroke-width="4"/>
+    <circle cx="356" cy="370" r="3" fill="#FF4859"/><circle cx="504" cy="370" r="3" fill="#FF4859"/>
+  </g>
+  <rect x="158" y="195" width="522" height="268" rx="18" fill="url(#video)" fill-opacity=".10"/>
+  <circle cx="419" cy="329" r="29" fill="#000" fill-opacity=".48" stroke="#FFF" stroke-opacity=".42"/>
+  <path d="m413 316 17 13-17 13v-26Z" fill="#FFF"/>
+
+  <text x="158" y="495" fill="#83919A" font-family="Arial, sans-serif" font-size="14">7:25 AM · Dec 2, 2026 · 762.7K views</text>
+  <path d="M100 543h580" stroke="#FFFFFF" stroke-opacity=".12"/>
+  <g fill="#83919A" font-family="Arial, sans-serif" font-size="14">
+    <text x="136" y="571">◯ 158</text><text x="266" y="571">↻ 319</text><text x="396" y="571">♡ 4 mil</text><text x="516" y="571">▢ 1 mil</text>
+  </g>
+  <path d="M640 552v18m-7-7 7 7 7-7" stroke="#83919A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g filter="url(#menuShadow)">
+    <rect x="687" y="185" width="372" height="255" rx="20" fill="#16181C"/>
+    <rect x="687.5" y="185.5" width="371" height="254" rx="19.5" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <g fill="#F7F9F9" font-family="Arial, sans-serif" font-size="17" font-weight="700">
+      <text x="747" y="231">Send via Chat</text>
+      <text x="747" y="286">Copy link</text>
+      <text x="747" y="341">Share post via...</text>
+    </g>
+    <g stroke="#E7ECEF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M711 218a9 9 0 1 1 4 7l-5 2 1-5a9 9 0 0 1 0-4Z"/>
+      <path d="M719 273a7 7 0 0 1 10-10m-3 17a7 7 0 0 1-10-10m5 5 8-8"/>
+      <path d="M720 326v15m-6-6 6 6 6-6m-12 10h12"/>
+    </g>
+    <rect x="698" y="360" width="350" height="64" rx="12" fill="#1D9BF0" fill-opacity=".16"/>
+    <path d="M713 392a7 7 0 0 1 7-7h4m0 16h-4a7 7 0 1 1 0-14m-2 9h10m-2-11h4a7 7 0 1 1 0 14h-4" stroke="#1D9BF0" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="747" y="400" fill="#F7F9F9" font-family="Arial, sans-serif" font-size="17" font-weight="700">Get video link</text>
+  </g>
+
+  <g>
+    <rect x="394" y="548" width="347" height="58" rx="29" fill="#16181C" stroke="#30363B"/>
+    <circle cx="425" cy="577" r="15" fill="#1D9BF0"/>
+    <path d="m418 577 5 5 9-10" stroke="#FFF" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="452" y="583" fill="#F7F9F9" font-family="Arial, sans-serif" font-size="15" font-weight="700">Link copied!</text>
+    <circle cx="704" cy="577" r="3" fill="#1D9BF0"/>
+    <circle cx="716" cy="577" r="3" fill="#1D9BF0" fill-opacity=".55"/>
+  </g>
+</svg>
