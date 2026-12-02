@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "X Video Link",
+  "name": "X Video Link Copier",
   "description": "Copy a direct CDN link for videos posted on X.",
   "version": "1.2.1",
   "icons": {
